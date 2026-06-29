@@ -3,6 +3,11 @@
 // ============================================================
 const firebaseConfig = {};
 
+const authMailAndPass = {
+  email: "esp32@gasalarm.com",
+  password: "esp32pass123",
+};
+
 firebase.initializeApp(firebaseConfig);
 const auth = firebase.auth();
 const db = firebase.database();
@@ -163,7 +168,7 @@ function pushPoint(chart, value) {
 // Đăng nhập Firebase
 // ─────────────────────────────────────────────────────────────
 auth
-  .signInWithEmailAndPassword("esp32@gasalarm.com", "esp32pass123")
+  .signInWithEmailAndPassword(authMailAndPass.email, authMailAndPass.password)
   .then(() => {
     setConnectionStatus(true);
     startListening();
@@ -210,8 +215,8 @@ function startListening() {
     // Presence
     const presence = d.presence?.detected ?? false;
     document.getElementById("presence-value").textContent = presence
-      ? "🟢 Có người"
-      : "⚫ Không có người";
+      ? "Có người"
+      : "Không có người";
     document.getElementById("card-presence").className = "card" + (isTestMode ? " testing" : "");
     document.getElementById("badge-presence").textContent = presence ? "Có người" : "Không";
     pushPoint(chartPresence, presence ? 1 : 0);
