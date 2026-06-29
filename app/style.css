@@ -9,6 +9,10 @@ body {
   background: #0f172a;
   color: #e2e8f0;
   min-height: 100vh;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
 }
 
 /* HEADER */
