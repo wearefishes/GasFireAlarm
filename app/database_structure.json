@@ -1,0 +1,26 @@
+{
+  "device": {
+    "gas": {
+      "value": 0,
+      "leak": false
+    },
+    "temperature": {
+      "value": 0.0
+    },
+    "presence": {
+      "detected": false
+    },
+    "alarm": {
+      "active": false,
+      "source": "NONE"
+    },
+    "control": {
+      "reset": false,
+      "enable": true
+    },
+    "setting": {
+      "gasThreshold": 1500,
+      "fireThreshold": 60.0
+    }
+  }
+}

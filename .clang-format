@@ -1,0 +1,20 @@
+BasedOnStyle: Google
+NamespaceIndentation: All
+IndentWidth: 4
+TabWidth: 4
+UseTab: Never
+BreakBeforeBraces: Attach
+
+SortIncludes: false
+
+AlignConsecutiveMacros: true
+# AlignConsecutiveAssignments: true # căn các phép gán liên tiếp
+# AlignConsecutiveDeclarations: true # căn các khai báo biến liên tiếp
+AllowShortFunctionsOnASingleLine: Empty
+
+BinPackArguments: false
+BinPackParameters: false
+
+AlwaysBreakAfterReturnType: None
+
+AccessModifierOffset: -4
